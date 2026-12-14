@@ -1,0 +1,623 @@
+Asam deoksiribonukleat, lebih dikenal dengan singkatan DNA (bahasa Inggris: deoxyribonucleic acid), adalah salah satu jenis asam nukleat yang memiliki kemampuan pewarisan sifat
+Keberadaan asam deoksiribonukleat ditemukan di dalam nukleoprotein yang membentuk inti sel
+James Dewey Watson dan Francis Crick merupakan ilmuwan pertama yang mengajukan model struktur DNA pada tahun 1953 dengan bentuk pilinan ganda
+Setiap DNA tersusun dari dua buah rantai polinukleotida
+DNA merupakan sejenis biomolekul yang menyimpan dan menyandi instruksi-instruksi genetika setiap organisme dan banyak jenis virus
+Instruksi-instruksi genetika ini berperan penting dalam pertumbuhan, perkembangan, dan fungsi organisme dan virus
+DNA merupakan asam nukleat; bersamaan dengan protein dan karbohidrat, asam nukleat adalah makromolekul esensial bagi seluruh makhluk hidup yang diketahui
+Kebanyakan molekul DNA terdiri dari dua unting biopolimer yang berpilin satu sama lainnya membentuk heliks ganda
+Dua unting DNA ini dikenal sebagai polinukleotida karena keduanya terdiri dari satuan-satuan molekul yang disebut nukleotida
+Tiap-tiap nukleotida terdiri atas salah satu jenis basa nitrogen (guanina (G), adenina (A), timina (T), atau sitosina (C)), gula monosakarida yang disebut deoksiribosa, dan gugus fosfat
+Nukleotida-nukelotida ini kemudian tersambung dalam satu rantai ikatan kovalen antara gula satu nukleotida dengan fosfat nukelotida lainnya
+Hasilnya adalah rantai punggung gula-fosfat yang berselang-seling
+Menurut kaidah pasangan basa (A dengan T dan C dengan G), ikatan hidrogen mengikat basa-basa dari kedua unting polinukleotida membentuk DNA unting ganda
+
+Dua unting DNA bersifat anti-paralel, yang berarti bahwa keduanya berpasangan secara berlawanan
+Pada setiap gugus gula, terikat salah satu dari empat jenis nukleobasa
+Urutan asam nukleat empat nukleobasa di sepanjang rantai punggung DNA inilah yang menyimpan kode informasi biologis
+Melalui proses biokimia yang disebut transkripsi, unting DNA digunakan sebagai templat untuk membuat unting RNA
+Unting RNA ini kemudian ditranslasikan untuk menentukan urutan asam amino protein yang dibangun
+Struktur kimia DNA yang ada membuatnya sangat cocok untuk menyimpan informasi biologis setiap makhluk hidup
+Rantai punggung DNA resisten terhadap pembelahan kimia, dan kedua-dua unting dalam struktur unting ganda DNA menyimpan informasi biologis yang sama
+Karenanya, informasi biologis ini akan direplikasi ketika dua unting DNA dipisahkan
+Sebagian besar DNA (lebih dari 98% pada manusia) bersifat non-kode, yang berarti bagian ini tidak berfungsi menyandikan protein
+Dalam sel, DNA tersusun dalam kromosom
+Semasa pembelahan sel, kromosom-kromosom ini diduplikasi dalam proses yang disebut replikasi DNA
+Organisme eukariotik (hewan, tumbuhan, fungi, dan protista) menyimpan kebanyakan DNA-nya dalam inti sel dan sebagian kecil sisanya dalam organel seperti mitokondria ataupun kloroplas
+Sebaliknya organisme prokariotik (bakteri dan arkaea) menyimpan DNA-nya hanya dalam sitoplasma
+Dalam kromosom, protein kromatin seperti histon berperan dalam penyusunan DNA menjadi struktur kompak
+Struktur kompak inilah yang kemudian berinteraksi antara DNA dengan protein lainnya, sehingga membantu kontrol bagian-bagian DNA mana sajakah yang dapat ditranskripsikan
+Para ilmuwan menggunakan DNA sebagai alat molekuler untuk menyingkap teori-teori dan hukum-hukum fisika, seperti misalnya teorema ergodik dan teori elastisitas
+Sifat-sifat materi DNA yang khas membuatnya sangat menarik untuk diteliti bagi ilmuwan dan insinyur yang bekerja di bidang mikrofabrikasi dan nanofabrikasi material
+Beberapa kemajuan di bidang material ini misalnya origami DNA dan material hibrida berbasis DNA
+Sifat-sifat DNA 
+
+DNA merupakan sebuah polimer yang terdiri dari satuan-satuan berulang yang disebut nukleotida
+Tiap-tiap nukleotida terdiri dari tiga komponen utama, yakni gugus fosfat, gula deoksiribosa, dan basa nitrogen (nukleobasa)
+Pada DNA, nukleobasa yang ditemukan adalah Adenina (A), Guanina (G), Sitosina (C) dan Timina (T)
+Nukleobasa yang terhubung dengan sebuah gugus gula disebut sebagai nukleosida, dan nukleosida yang terhubung dengan satu atau lebih gugus fosfat disebut sebagai nukleotida
+Polimer yang terdiri dari nukleotida yang saling terhubung menjadi satu rantai disebut sebagai polinukleotida
+Sehingga DNA termasuk pula ke dalam polinukleotida
+Rantai punggung unting DNA terdiri dari gugus fosfat dan gula yang berselang-seling
+Gula pada DNA adalah gula pentosa (berkarbon lima), yaitu 2-deoksiribosa
+Dua gugus gula terhubung dengan fosfat melalui ikatan fosfodiester antara atom karbon ketiga pada cincin satu gula dan atom karbon kelima pada gula lainnya
+Ikatan yang tidak simetris ini membuat DNA memiliki arah atau orientasi tertentu
+Pada struktur heliks ganda, orientasi rantai nukleotida pada satu unting berlawanan dengan orientasi nukleotida unting lainnya
+Hal ini disebut sebagai antiparalel
+Kedua ujung asimetris DNA disebut sebagai 5' (lima prima) dan 3' (tiga prima)
+Ujung 5' memiliki gugus fosfat terminus, sedangkan ujung 3' memiliki gugus hidroksi terminus
+Salah satu perbedaan utama DNA dan RNA adalah gula penyusunnya, yakni gula 2-deoksiribosa pada DNA digantikan gula ribosa pada RNA
+Dalam organisme hidup, DNA biasanya ditemukan dalam bentuk berpasangan dan terikat kuat
+Dua unting DNA saling berpilin membentuk heliks ganda
+Heliks ganda ini distabilisasi oleh dua ikatan hidrogen antar nukleotida dan interaksi tumpukan antar nukleobasa aromatik
+Dalam lingkungan sel yang berair, ikatan π konjugasi antar basa nukleotida tersusun tegak lurus terhadap sumbu pilinan DNA
+Hal ini meminimalisasi interaksi dengan cangkang solvasi, dan sehingganya menurunkan energi bebas Gibbs
+Struktur DNA semua jenis spesies terdiri dari dua rantai heliks yang berpilin dengan jarak antar putaran heliks 34 Å (3,4 nanometer) dan jari-jari 10 Å (1
+Menurut kajian lainnya, ketika diukur menggunakan larutan tertentu, rantai DNA memiliki lebar 22-26 Å (2,2-2,6 nanometer) sedangkan satu satuan nukleotida memiliki panjang 33 Å (0,33 nm)
+Walaupun satuan nukleotida ini sangatlah kecil, polimer DNA dapat memiliki jutaan nukleotida yang terangkai seperti rantai
+Misalnya, kromosom 1 yang merupakan kromosom terbesar pada manusia mengandung sekitar 220 juta pasangan basa
+Nukleobasa DNA 
+Nukleobasa diklasifikasikan ke dalam dua jenis: purina (A dan G) yang berupa fusi senyawa heterolingkar beranggota lima dengan senyawa heterolingkar beranggota enam, dan pirimidina (C dan T) yang berupa cincin beranggota enam
+Pirimidina lainnya, urasil (U), biasanya menggantikan timina pada RNA
+Perbedaan urasil dengan timina terletak pada ketiadaan gugus metil pada cincin urasil
+Selain kelima nukleobasa tersebut, terdapat pula sejumlah besar analog asam nukleat buatan yang telah disintesis untuk mengkaji sifat-sifat asam nukleat dan digunakan dalam bioteknologi
+Urasil biasanya tidak ditemukan dalam DNA (ditemukan dalam sel hanya sebagai produk uraian sitosina)
+Namun pada sejumlah bakteriofag– bakteriofag PBS1 dan PBS2 Bacillus subtilis dan bakteriofag piR1-37 Yersinia– timina telah digantikan oleh urasil
+Fag lainnya - fag S6 Staphylococcus - juga telah diidentifikasi mempunyai urasil pada genomnya
+Basa J (beta-d-glukopiranosiloksimetilurasil) yang merupakan bentuk modifikasi dari urasil juga dapat ditemukan pada sejumlah organisme: flagellata Diplonema dan Euglena, dan seluruh organisme marga kinetoplastid Biosintesis basa J terjadi dalam dua tahap: pada tahap pertama, basa timina spesifik pada DNA diubah menjadi hidroksimetildeoksiuridina (HOMedU); pada tahap kedua HOMedU diglikosilasi menjadi basa J
+Protein-protein yang mengikat basa J ini juga telah berhasil diidentifikasi
+Protein-protein ini tampaknya merupakan kerabat jauh dari onkogen Tet1 yang terlibat dalam patogenesis leukemia myeloid akut
+Basa J tampaknya bekerja sebagai sinyal terminasi untuk RNA polimerase II
+Alur DNA 
+Pada struktur heliks ganda DNA, terdapat ruang antar unting DNA yang juga berbentuk alur heliks
+Ruang kosong ini bersebelahan dengan pasangan basa dan merupakan tapak ikatan yang potensial
+Dikarenakan kedua unting DNA tidak berposisi secara simetris satu sama lainnya, alur yang dihasilkan jugalah tidak berukuran sama
+Satu alur yang disebut alur mayor, memiliki lebar 22 Å, sedangkan alur lainnya yang disebut alur minor, memiliki lebar 12 Å
+Lebarnya alur mayor berarti bahwa tepi-tepi basa nukleotida dapat lebih mudah diakses melalui alur mayor daripada melalui alur minor
+Akibatnya, protein-protein seperti faktor-faktor transkripsi yang mengikat pada urutan basa tertentu biasanya melakukan kontak dengan basa melalui alur mayor
+Situasi ini dapat bervariasi pada konformasi DNA yang tak lazim dalam sel, walaupun alur mayor dan minor selalu dinamai demikian untuk menrefleksikan perbedaan ukuran yang terlihat apabila DNA dipuntir balik menjadi bentuk lazim B
+Pemasangan basa 
+
+Pada heliks ganda DNA, tiap jenis nukleobasa pada satu unting DNA berikatan hanya dengan satu jenis nukleobasa dari unting DNA lainnya
+Hal ini disebut sebagai pemasangan basa komplementer
+Purina akan membentuk ikatan hidrogen dengan pirimidina; adenina berikatan dengan timina dalam dua ikatan hidrogen, dan sitosina berikatan dengan guanina dalam tiga ikatan hidrogen
+Susunan dua nukleotida ini disebut sebagai satu pasangan basa
+Karena ikatan hidrogen tidak bersifat kovalen, ia dapat putuskan dan digabung kembali relatif mudah
+Kedua unting DNA dalam heliks ganda oleh karenanya dapat ditarik terbuka seperti zipper, baik melalui gaya mekanika maupun temperatur tinggi
+Karena pasangan basa ini bersifat komplementer, semua informasi pada urutan unting ganda heliks DNA terduplikasi pada tiap unting
+Hal ini sangat penting dalam replikasi DNA
+Interaksi reversible dan spesifik antara pasangan basa komplementer sangat kritikal terhadap keseluruhan fungsi DNA dalam makhluk hidup
+Atas, pasangan basa GC dengan tiga ikatan hidrogen
+Bawah, pasangan basa AT dengan dua ikatan hidrogen
+Ikatan hidrogen non-kovalen ditunjukkan oleh garis putus-putus
+Dua jenis pasangan basa mempunyai jumlah ikatan hidrogen yang berbeda
+Pasangan AT memiliki dua ikatan hidrogen, sedangkan pasangan GC memiliki tiga ikatan hidrogen
+DNA yang mengandung pasangan basa GC yang tinggi lebih stabil daripada DNA berpasangan basa GC rendah
+Sebagaimana telah disebutkan di atas, kebanyakan molekul DNA ditemukan dalam keadaan unting ganda yang berikatan secara non-kovalen dan berbentuk heliks
+Struktur unting ganda ini (dsDNA, double-stranded DNA) utamanya distabilkan oleh interaksi tumpukan basa intra-unting
+Interaksi yang terkuat ada pada tumpukan G dengan C
+Kedua unting tersebut dapat dipisahkan menjadi dua molekul DNA unting tunggal (ssDNA, single-stranded DNA) melalui proses yang dinamakan peleburan DNA
+Peleburan terjadi pada temperatur tinggi, kadar garam yang reandah, dan nilai pH yang tinggi (DNA juga melebur pada nilai pH rendah, tetapi dikarenakan DNA tidak stabil akibat depurinasi asam, peleburan pH rendah jarang digunakan)
+Stabilitas dsDNA tidak hanya bergantung pada kandungan GC (% pasangan basa G,C) DNA, namun juga tergantung pada urutan basa (tumpukan basa) dan panjang molekul DNA tersebut (molekul yang lebih panjang lebih stabil)
+Oleh sebab itu, kekuatan ikatan antar dua unting DNA ditentukan oleh persentase pasangan basa GC dan keseluruhan panjang heliks ganda DNA
+Heliks DNA　yang panjang dengan kandungan GC yang tinggi memiliki interaksi antar-unting yang lebih kuat; sebaliknya heliks DNA yang pendek dengan kandungan AT yang tinggi memiliki interaksi antar-unting yang lebih lemah
+Dalam proses biologis, bagian heliks ganda DNA yang perlu dipisahkan dengan mudah seperti kotak Pribnow TATAAT pada beberapa promotor cenderung memiliki kandungan AT yang tinggi
+Stabilitas DNA dapat diukur melalui berbagai cara; umumnya stabilitas DNA diukur berdasarkan temperatur lebur DNA (disebut juga nilai Tm), yakni temperatur di mana 50% molekul DNA unting ganda terurai menjadi molekul DNA unting tunggal
+Temperatur lebur ini bergantung pada kekuatan ionik dan konsentrasi DNA
+Ketika seluruh pasangan basa dalam heliks ganda DNA terurai, kedua unting DNA akan terpisah sebagai dua molekul yang berdiri sendiri
+Unting-unting tunggal DNA ini tidak memiliki bentuk tunggal yang sama, walaupun beberapa konformasi lebih stabil daripada konformasi lainnya
+Sense dan antisense 
+
+Sebuah urutan sekuens DNA disebut sebagai "sense" apabila urutan basa DNA-nya sama dengan urutan kopi RNA duta yang ditranslasikan menjadi protein
+Urutan pada unting komplementernya disebut sebagai urutan "antisense"
+Baik urutan sense dan antisense dapat ditemukan pada berbagai bagian unting DNA yang sama (kedua unting DNA dapat mengandung baik urutan sense maupun antisense)
+Pada prokariota dan eukariota, urutan RNA antisense juga diproduksi, namun fungsi RNA antisense ini tidaklah diketahui dengan jelas
+RNA antisense diajukan terlibat dalam regulasi ekspresi gen melalui pemasangan basa RNA-RNA
+Pada sebagian kecil urutan DNA prokariota dan eukariota, dan sebagian besar urutan DNA plasmid dan virus, perbedaan antara unting sense dan antisense menjadi kabur dikarenakan terdapatnya gen yang tumpang tindih
+Dalam hal ini, beberapa urutan DNA memiliki tugas ganda, yakni menyandikan protein pertama ketika dibaca melalui salah satu unting, dan menyandikan protein kedua ketika dibaca dengan arah berlawanan melalui unting komplementernya
+Pada bakteri, ketumpangtindihan ini kemungkinan terlibat dalam regulasi transkripsi gen
+Sedangkan pada virus, gen yang tumpang tindih ini meningkatkan jumlah informasi yang dapat disandikan dalam genom virus yang berukuran kecil
+Pemilinan kumparan (Supercoiling) 
+
+DNA dapat dipuntir menjadi seperti tali melalui proses yang disebut pemilinan kumparan DNA
+Pada kondisi "relaksasi", unting DNA biasanya akan mengitari sumbu heliks ganda setiap 10,4 pasangan basa
+Namun jika DNA dipuntir, unting-untingnya dapat tergulung menjadi lebih rapat ataupun tergulung menjadi lebih longgar
+Jika DNA dipuntir searah putaran heliks, basa-basa dalam unting DNA akan terikat lebih rapat
+Hal ini dinamakan pemilinan kumparan positif
+Sebaliknya jika DNA dipuntir berlawanan putaran heliks, basa-basa dalam unting DNA akan terlepas lebih mudah
+Hal ini dinamakan pemilinan kumparan negatif
+Secara alamiah, kebanyakan DNA memiliki bentuk pemilinan kumparan negatif yang disebabkan oleh enzim topoisomerase
+Enzim ini juga diperlukan untuk melepaskan tegangan puntiran yang dialami DNA semasa proses transkripsi dan replikasi
+Struktur alternatif DNA 
+Terdapat banyak kemungkinan konformasi-konformasi DNA yang dapat kita temukan, di antaranya A-DNA, B-DNA, dan Z-DNA, walaupun hanya B-DNA dan Z-DNA saja yang telah diamati secara langsung pada organisme fungsional
+Konformasi-konformasi yang diadopsi oleh DNA bergantung pada tingkat hidrasi DNA, urutan DNA, tingkat dan arah pilinan kumparan DNA, modifikasi kimiawi pada basa DNA, jenis dan konsentrasi ion-ion logam, maupun keberadaan poliamina dalam larutan
+Basis buatan 
+Beberapa nukleobasa buatan telah berhasil disintesis, dan berhasil dimasukkan ke dalam analog DNA berbasa delapan bernama DNA Hachimoji
+Fungsi biologis
+
+Replikasi 
+
+Replikasi merupakan proses pelipatgandaan DNA
+Proses replikasi ini diperlukan ketika sel akan membelah diri
+Pada setiap sel, kecuali sel gamet, pembelahan diri harus disertai dengan replikasi DNA supaya semua sel turunan memiliki informasi genetik yang sama
+Pada dasarnya, proses replikasi memanfaatkan fakta bahwa DNA terdiri dari dua rantai dan rantai yang satu merupakan "konjugat" dari rantai pasangannya
+Dengan kata lain, dengan mengetahui susunan satu rantai, maka susunan rantai pasangan dapat dengan mudah dibentuk
+Ada beberapa teori yang mencoba menjelaskan bagaimana proses replikasi DNA ini terjadi
+Salah satu teori yang paling populer menyatakan bahwa pada masing-masing DNA baru yang diperoleh pada akhir proses replikasi; satu rantai tunggal merupakan rantai DNA dari rantai DNA sebelumnya, sedangkan rantai pasangannya merupakan rantai yang baru disintesis
+Rantai tunggal yang diperoleh dari DNA sebelumnya tersebut bertindak sebagai "cetakan" untuk membuat rantai pasangannya
+Proses replikasi memerlukan protein atau enzim pembantu; salah satu yang terpenting dikenal dengan nama DNA polimerase, yang merupakan enzim pembantu pembentukan rantai DNA baru yang merupakan suatu polimer
+Proses replikasi diawali dengan pembukaan untaian ganda DNA pada titik-titik tertentu di sepanjang rantai DNA
+Proses pembukaan rantai DNA ini dibantu oleh enzim helikase yang dapat mengenali titik-titik tersebut, dan enzim girase yang mampu membuka pilinan rantai DNA
+Setelah cukup ruang terbentuk akibat pembukaan untaian ganda ini, DNA polimerase masuk dan mengikat diri pada kedua rantai DNA yang sudah terbuka secara lokal tersebut
+Proses pembukaan rantai ganda tersebut berlangsung disertai dengan pergeseran DNA polimerase mengikuti arah membukanya rantai ganda
+Monomer DNA ditambahkan di kedua sisi rantai yang membuka setiap kali DNA polimerase bergeser
+Hal ini berlanjut sampai seluruh rantai telah benar-benar terpisah
+Proses replikasi DNA ini merupakan proses yang rumit namun teliti
+Proses sintesis rantai DNA baru memiliki suatu mekanisme yang mencegah terjadinya kesalahan pemasukan monomer yang dapat berakibat fatal
+Karena mekanisme inilah kemungkinan terjadinya kesalahan sintesis amatlah kecil
+Penggunaan DNA dalam teknologi dan riset ilmiah
+
+DNA dalam forensik 
+Ilmuwan forensik dapat menggunakan DNA yang terdapat dalam darah, sperma, kulit, liur atau rambut yang tersisa di tempat kejadian kejahatan untuk mengidentifikasi kemungkinan tersangka, sebuah proses yang disebut fingerprinting genetika atau pemprofilan DNA (DNA profiling)
+Dalam pemprofilan DNA panjang relatif dari bagian DNA yang berulang seperti short tandem repeats dan minisatelit, dibandingkan
+Pemprofilan DNA dikembangkan pada 1984 oleh genetikawan Inggris Alec Jeffreys dari Universitas Leicester, dan pertama kali digunakan untuk mendakwa Colin Pitchfork pada 1988 dalam kasus pembunuhan Enderby di Leicestershire, Inggris
+Banyak yurisdiksi membutuhkan terdakwa dari kejahatan tertentu untuk menyediakan sebuah contoh DNA untuk dimasukkan ke dalam basis data komputer
+Hal ini telah membantu investigator menyelesaikan kasus lama di mana pelanggar tidak diketahui dan hanya contoh DNA yang diperoleh dari tempat kejadian (terutama dalam kasus pemerkosaan antar orang tak dikenal)
+Metode ini adalah salah satu teknik paling tepercaya untuk mengidentifikasi seorang pelaku kejahatan, tetapi tidak selalu sempurna, misalnya bila tidak ada DNA yang dapat diperoleh, atau bila tempat kejadian terkontaminasi oleh DNA dari banyak orang
+DNA dalam komputasi 
+DNA memainkan peran penting dalam ilmu komputer, baik sebagai masalah riset dan sebagai sebuah cara komputasi
+Riset dalam algoritme pencarian string, yang menemukan kejadian dari urutan huruf di dalam urutan huruf yang lebih besar, dimotivasi sebagian oleh riset DNA, di mana algoritme ini digunakan untuk mencari urutan tertentu dari nukleotida dalam sebuah urutan yang besar
+Dalam aplikasi lainnya seperti editor text, bahkan algoritme sederhana untuk masalah ini biasanya mencukupi, tetapi urutan DNA menyebabkan algoritme-algoritme ini untuk menunjukkan sifat kasus-mendekati-terburuk dikarenakan jumlah kecil dari karakter yang berbeda
+Teori database juga telah dipengaruhi oleh riset DNA, yang memiliki masalah khusus untuk menaruh dan memanipulasi urutan DNA
+Database yang dikhususkan untuk riset DNA disebut database genomik, dam harus menangani sejumlah tantangan teknis yang unik yang dihubungkan dengan operasi pembandingan kira-kira, pembandingan urutan, mencari pola yang berulang, dan pencarian homologi
+DNA dalam kajian Islam 
+DNA memainkan peran penting dalam kajian Islam seperti studi tafsir Al-Qur'an, terutama ketika mengkaji tema-tema yang terkait dengan nasab, genealogi, silsilah dan sejarah
+Ilmuwan yang ahli di bidang DNA dan memadukan kajiannya dengan kajian Al-Qur'an adalah Shohibul Faroji Al-Azhmatkhan  dengan karyanya Tafsir Midadurrahman sebanyak 115 jilid dan menjadi mufassir yang mendapatkan penghargaan MURI sebagai penulis tafsir terpanjang dan tertebal di seluruh dunia
+, dalam tafsir ini dikaji secara detail tentang DNA dari Nabi Adam sampai dikaji juga DNA dari 3110 Fam keturunan Nabi Muhammad dari 1555 fam keturunan Hasan bin Ali dan 1555 Fam keturunan Husain bin Ali di 199 Negara seluruh dunia
+Sejarah 
+DNA pertama kali berhasil dimurnikan pada tahun 1868 oleh ilmuwan Swiss Friedrich Miescher di Tubingen, Jerman, yang menamainya nuclein berdasarkan lokasinya di dalam inti sel
+Namun, penelitian terhadap peranan DNA di dalam sel baru dimulai pada awal abad 20, bersamaan dengan ditemukannya postulat genetika Mendel
+DNA dan protein dianggap dua molekul yang paling memungkinkan sebagai pembawa sifat genetis berdasarkan teori tersebut
+Dua eksperimen pada dekade 40-an membuktikan fungsi DNA sebagai materi genetik
+Dalam penelitian oleh Avery dan rekan-rekannya, ekstrak dari sel bakteri yang satu gagal men-transform sel bakteri lainnya kecuali jika DNA dalam ekstrak dibiarkan utuh
+Eksperimen yang dilakukan Hershey dan Chase membuktikan hal yang sama dengan menggunakan pencari jejak radioaktif ()
+Misteri yang belum terpecahkan ketika itu adalah: "bagaimanakah struktur DNA sehingga ia mampu bertugas sebagai materi genetik"
+Persoalan ini dijawab oleh Francis Crick dan koleganya James Watson berdasarkan hasil difraksi sinar X pada DNA oleh Maurice Wilkins dan Rosalind Franklin
+Pada tahun 1953, James Watson dan Francis Crick mendefinisikan DNA sebagai polimer yang terdiri dari 4 basa dari asam nukleat, dua dari kelompok purina:adenina dan guanina; dan dua lainnya dari kelompok pirimidina:sitosina dan timina
+Keempat nukleobasa tersebut terhubung dengan glukosa fosfat
+Maurice Wilkins dan Rosalind Franklin menemukan bahwa molekul DNA berbentuk heliks yang berputar setiap 3,4 nm, sedangkan jarak antar molekul nukleobasa adalah 0,34 nm, hingga dapat ditentukan bahwa terdapat 10 molekul nukleobasa pada setiap putaran DNA
+Setelah diketahui bahwa diameter heliks DNA sekitar 2 nm, baru diketahui bahwa DNA terdiri bukan dari 1 rantai, melainkan 2 rantai heliks
+Crick, Watson, dan Wilkins mendapatkan hadiah Nobel Kedokteran pada 1962 atas penemuan ini
+Franklin, karena sudah wafat pada waktu itu, tidak dapat dianugerahi hadiah ini
+Konfirmasi akhir mekanisme replikasi DNA dilakukan lewat percobaan Meselson-Stahl yang dilakukan tahun 1958
+Referensi 
+
+Nukleat asam DNA
+Asam nukleat
+Muhammad Anwar el-Sadat; ) adalah seorang politikus Mesir yang menjabat sebagai presiden Mesir ketiga, dari 15 Oktober 1970 hingga pembunuhannya oleh perwira tentara fundamentalis pada 6 Oktober 1981
+Anwar adalah seorang senior anggota Perwira Bebas yang menggulingkan Raja Farouk dalam Revolusi Mesir 1952, dan orang kepercayaan dekat Presiden Gamal Abdel Nasser, di mana dia menjabat sebagai Wakil Presiden dua kali dan dia menggantikannya sebagai presiden pada tahun 1970
+Pada tahun 1978, Sadat dan Menachem Begin, Perdana Menteri Israel, menandatangani perjanjian damai bekerja sama dengan Presiden Amerika Serikat Jimmy Carter, di mana mereka diakui dengan Hadiah Nobel Perdamaian
+Dalam sebelas tahun sebagai presiden, ia mengubah lintasan Mesir, berangkat dari banyak prinsip politik dan ekonomi Nasserisme, melembagakan kembali sistem multi-partai, dan meluncurkan kebijakan ekonomi Infitah
+Sebagai Presiden, ia memimpin Mesir dalam Perang Yom Kippur tahun 1973 untuk merebut kembali Semenanjung Sinai Mesir, yang telah diduduki Israel sejak Perang Enam Hari tahun 1967, menjadikannya pahlawan di Mesir dan, untuk sementara waktu, Dunia Arab yang lebih luas
+Setelah itu, ia terlibat dalam negosiasi dengan Israel, yang berpuncak pada Perjanjian Perdamaian Mesir-Israel; ini memenangkan dia dan Menachem Begin Hadiah Nobel Perdamaian, membuat Sadat pemenang Nobel Muslim pertama
+Meskipun reaksi terhadap perjanjian—yang mengakibatkan kembalinya Sinai ke Mesir—umumnya menguntungkan di kalangan orang Mesir, perjanjian itu ditolak oleh Ikhwanul Muslimin dan kaum kiri, yang merasa Sadat telah mengabaikan upaya untuk memastikan negara Palestina
+Dengan pengecualian Sudan, dunia Arab dan Organisasi Pembebasan Palestina (PLO) sangat menentang upaya Sadat untuk membuat perdamaian terpisah dengan Israel tanpa konsultasi terlebih dahulu dengan negara-negara Arab
+Penolakannya untuk berdamai dengan mereka atas masalah Palestina mengakibatkan Mesir diskors dari Liga Arab 1979-1989
+Perjanjian damai juga merupakan salah satu faktor utama yang menyebabkan pembunuhannya; pada 6 Oktober 1981, militan yang dipimpin oleh Khalid Islambouli menembaki Sadat dengan senapan otomatis selama parade 6 Oktober di Kairo, membunuhnya
+Latar belakang 
+Sadat dilahirkan di Mit Abu Al-Kum, Al-Minufiyah, Mesir, dalam sebuah keluarga Mesir-sudan yang miskin, dengan 12 saudara laki-laki dan perempuan
+Ayahnya adalah seorang Mesir, sementara ibunya orang Sudan
+Salah seorang saudara laki-lakinya, Atef Sadat, kelak menjadi seorang pilot dan terbunuh dalam Perang Yom Kippur pada Oktober 1973
+Anwar lulus dari Akademi Militer Kerajaan di Kairo pada 1938 dan ditempatkan di Korps Isyarat
+Ia bergabung dengan Gerakan Perwira Bebas, yang bertekad untuk membebaskan Mesir dari kekuasaan Britania Raya
+Pada Perang Dunia II ia dipenjarakan oleh Britania atas usaha-usahanya untuk mendapatkan bantuan dari Kekuatan Poros dalam mengusir pasukan-pasukan pendudukan Britania
+Ia ikut serta dalam kudeta 1952 yang menggulingkan Raja Farouk II
+Ketika revolusi meletus, ia diperintahkan mengambil alih jaringan radio dan mengumumkan pecahnya revolusi kepada rakyat Mesir
+Pada 1964, setelah memegang berbagai jabatan dalam pemerintahan Mesir, ia dipilih oleh Presiden Gamal Abdel Nasser untuk menjabat sebagai Wakil Presiden
+Ia menduduki jabatan itu hingga 1966, dan sekali lagi dari 1969 hingga 1970
+Setelah Nasser meninggal, Anwar Sadat dilantik menjadi Presiden
+Pada tahun 1973, Anwar Sadat, bersama-sama dengan Hafez Al Assad, Syria, memimpin Mesir dalam Perang Yom Kippur melawan Israel, untuk merebut kembali semenanjung Sinai, yang dicaplok oleh Israel ketika Krisis Terusan Suez 1956 dan Perang Enam Hari
+Meskipun dalam pertempuran ini masih dipertentangkan pihak menang ataupun kalah, serta hasil Perjanjian Camp David yang menetapkan Sinai kembali ketangan Mesir, keberhasilan Anwar Sadat menaikan moral rakyat Mesir dan Dunia Arab serta mengadakan untuk perjanjian damai beberapa tahun berikutnya
+Perjanjian damai Camp David yang diprakarsai Jimmy Carter dan Henry Kissinger memang mengembalikan wilayah Mesir yang sebelumnya direbut oleh Israel pada perang 1967
+Namun tidak mengembalikan Dataran Tinggi Golan yang direbut Israel kepada Syria pada perang 1967
+Meski secara politik, perang Yom Kippur atau Perang Ramadhan 1973 itu menguntungkan dunia Arab, masalah Palestina dan Jerusalem terutama Jerusalem Timur yang direbut Israel pada perang 1967 masih mengganjal bahkan beberapa kalangan mengatakan dilupakan
+Hal ini membuat kemarahan dari kalangan PLO, kaum fundamentalis dan pergerakan Islam dan kalangan Palestina serta dunia Arab, terutama setelah kunjungannya ke Jerussalem atas undangan Manachem Begin
+Pada tahun 1977, Anwar Sadat mengadakan kunjungan ke Jerusalem atas undangan Perdana Menteri Israel, Menachem Begin yang merupakan awal dari perundingan perdamaian antara Israel dan Mesir
+Pada tahun 1978, terciptalah Perjanjian Damai Camp David, yang mana Anwar Sadat dan Menachem Begin menerima Hadiah Nobel Perdamaian
+Bagaimanapun tindakan ini ditentang hebat oleh dunia Arab
+Banyak yang percaya bahwa hanya dengan ancaman militer dapat memaksa Israel berunding mengenai Palestina, dan Perjanjian Damai Camp David menepikan Mesir yang dianggap kekuatan militer di dunia Arab yang signifikan disamping Syria dan Irak pada saat itu
+Pada September 1981, Anwar Sadat mengenakan tindakan represif kepada organisasi pergerakan Islam yang diaggapnya fundamentalis, termasuk kumpulan pelajar, dan organisasi Koptik, yang dianggapnya dapat mengganggu stabilitas nasional Mesir, dengan mengadakan tindakan penangkapan dan penahanan menyebabkan dia dikecam diseluruh dunia di atas pelanggaran HAM dalam tindakannya itu
+Pada 6 Oktober 1981, Presiden Anwar Sadat tewas ditembak dalam sebuah parade militer oleh anggota tentara anggota Jihad Islam
+Ini merupakan organisasi muslim Mesir berhaluan keras yang menentang perjanjian damai Mesir dengan Israel
+Tindakan represif anggota Jihad Islam terlihat dalam peristiwa September
+Anwar Sadat kemudian digantikan oleh Wakil Presiden Hosni Mubarak
+Catatan kaki
+
+Referensi 
+
+Presiden Mesir
+Perdana Menteri Mesir
+Pemenang Hadiah Nobel Perdamaian
+Kepala negara yang dibunuh
+Person of the Year
+Pemimpin Perang Dingin
+Tokoh militer Mesir
+Kolonel
+Datuk Azhar Mansor adalah orang Malaysia pertama yang berhasil mengelilingi dunia dengan berlayar
+Mulanya ia merencanakan untuk melakukan pelayaran tersebut dalam waktu kurang dari 100 hari, tetapi ia menghadapi masalah dengan tiang layar yang patah ketika berada di Cape Horn, Amerika Selatan
+Namun Datuk Azhar Mansor akhirnya berhasil menempuh seluruh pelayarannya dalam waktu 190 hari
+Kegigihannya adalah contoh keunggulan Semangat Malaysia Baru
+Datuk Azhar Mansor yang berusia 41 tahun ketika berangkat pada 2 Februari 1999 itu belayar dengan kapal layarnya bernama Jalur Gemilang yang berharga RM2 juta
+Pelayaran Datuk Azhar meliputi 21,600 mil laut
+Pada 11 Agustus 1999, Datuk Azhar Mansor tiba dengan selamat di Awana Porto Malai Resort, Langkawi dan disambut sebagai seorang pahlawan oleh rakyat Malaysia dipimpin oleh Perdana Menteri Malaysia
+Kepahlawanan Datuk Azhar Mansor adalah sesuatu yang dapat dibanggakan oleh setiap rakyat Malaysia
+Usaha dan kegigihannya dalam mengarungi badai dan ombak adalah sumbangannya sebagai anak merdeka yang tidak gentar menanggung penderitaan rakyat yang hidup pada masa sebelum kemerdekaan
+Tokoh yang tidak memiliki informasi tahun kelahiran
+Arkeologi adalah ilmu yang mempelajari kebudayaan umat (manusia) masa lalu melalui kajian sistematis atas data bendawi yang ditinggalkan
+Kajian sistematis meliputi penemuan, dokumentasi, analisis, nilai-nilai budaya, norma, kebiasaan, hukum adat dan interpretasi data berupa artefak (budaya bendawi, seperti kapak batu dan bangunan candi) dan ekofak (benda lingkungan, seperti batuan, rupa muka bumi, dan fosil) maupun fitur (artefaktual yang tidak dapat dilepaskan dari tempatnya (situs arkeologi)
+Teknik penelitian yang khas adalah penggalian (ekskavasi) arkeologis, meskipun teknik survei masih dilakukan
+Arkeolog adalah sebutan untuk para sarjana, praktisi, atau ahli di bidang arkeologi
+Tujuan arkeologi beragam dan menjadi perdebatan yang panjang
+Di antaranya adalah yang disebut dengan paradigma arkeologi, yaitu menyusun sejarah kebudayaan, memahami perilaku manusia, serta mengerti proses perubahan budaya
+Karena bertujuan untuk memahami budaya manusia, maka ilmu ini termasuk ke dalam kelompok ilmu humaniora
+Meskipun demikian, terdapat berbagai ilmu bantu yang digunakan, antara lain sejarah, antropologi, geologi (dengan ilmu tentang lapisan pembentuk bumi yang menjadi acuan relatif umur suatu temuan arkeologis), geografi, arsitektur, paleoantropologi dan bioantropologi, fisika (antara lain dengan karbon c-14 untuk mendapatkan pertanggalan mutlak), ilmu metalurgi (untuk mendapatkan unsur-unsur suatu benda logam), serta filologi (mempelajari naskah lama)
+Arkeologi pada masa sekarang merangkumi berbagai bidang yang berkait
+Sebagai contoh, penemuan mayat yang dikubur akan menarik minat pakar dari berbagai bidang untuk mengkaji tentang pakaian dan jenis bahan digunakan, bentuk keramik dan cara penyebaran, kepercayaan melalui apa yang dikebumikan bersama mayat tersebut, pakar kimia yang mampu menentukan usia galian melalui cara seperti metode pengukuran karbon 14
+Sedangkan pakar genetik yang ingin mengetahui pergerakan perpindahan manusia purba, meneliti DNA-nya
+Secara khusus, arkeologi mempelajari budaya masa silam, yang sudah berusia tua, baik pada masa prasejarah (sebelum dikenal tulisan), maupun pada masa sejarah (ketika terdapat bukti-bukti tertulis)
+Pada perkembangannya, arkeologi juga dapat mempelajari budaya masa kini, sebagaimana dipopulerkan dalam kajian budaya bendawi modern (modern material culture)
+Karena bergantung pada benda-benda peninggalan masa lalu, maka arkeologi sangat membutuhkan kelestarian benda-benda tersebut sebagai sumber data
+Oleh karena itu, kemudian dikembangkan disiplin lain, yaitu pengelolaan sumberdaya arkeologi (Archaeological Resources Management), atau lebih luas lagi adalah pengelolaan sumberdaya budaya (CRM, Culture Resources Management)
+Definisi menurut tokoh 
+Paul Bahn: Arkeologi adalah studi sistematis masa lalu berdasarkan budaya material dengan tujuan membongkar, menjelaskan dan mengklasifikasikan peninggalan budaya, mendeskripsikan bentuk dan perilaku masyarakat masa lalu serta memahami sejarah manusia
+Grahame Clark: Arkeologi sebagai bentuk studi sistematis tentang material kuno untuk membentuk kembali sejarah
+Ini juga mengeksplorasi bagaimana kita bisa menjadi manusia dengan jiwa dan pikiran sebelum sistem tulisan ada
+Brian Fagan: Arkeologi adalah ilmiah studi masa lalu tentang perilaku manusia purba dari masa lalu hingga saat ini
+Ini juga menempatkan semua manusia di awal yang sama
+Cotrell Leonard: Arkeologi sebagai cerita tentang manusia dengan mengacu pada peninggalan seperti peralatan yang digunakan, monumen, kerangka manusia dan segala sesuatu yang dihasilkan dari inovasi yang diciptakannya
+de Leat: Arkeologi sebagai disiplin ilmu dan merupakan cabang dari sejarah
+Nik Hassan Shuhaimi Nik Abd
+Rahman: Awalnya suatu bentuk studi tentang material kuno melalui metode deskriptif sistematis sekitar abad ke-19 dan sekarang sebagai disiplin yang bertujuan untuk membentuk kembali sejarah budaya, cara hidup dan  proses budaya masyarakat prasejarah, proto-historis dan sejarah dengan mempelajari artefak dan non-artefak serta melihatnya dalam konteks lingkungan
+Walter Taylor: Arkeologi bukanlah sejarah atau antropologi
+Berdiri sebagai disiplin ilmu tersendiri dengan metode dan kelompok teknik tertentu untuk mengumpulkan atau memperoleh informasi tentang budaya
+Sejarah perkembangan
+
+Zaman Purbawanisme (prasejarah–1820) 
+Purbawanisme merupakan kombinasi kata dari 'purbawan' dan imbuhan dari bahasa Inggris '-isme'
+Menurut Kamus Dewan Bahasa dan Pustaka, purbawan memiliki maksud sebagai orang yang mengkaji, mengumpul dan menjual barang-barang antik manakala '-isme' bermaksud sifat dan kelakuan
+Dapat disimpulkan bahwa 'purbawanisme' berarti sikap dan perilaku orang yang mempelajari, mengoleksi, dan menjual barang antik
+Istilah yang lebih popular digunakan dalam bahasa Inggris adalah antiquity atau antiquarianism
+Istilah tersebut pertama kali muncul pada abad ke-15 sebagai salah satu cabang sejarah Renaissance Humanism
+Kegiatan purbawanisme yang pertama telah dilakukan oleh Nabonidus (555–538 SM), raja terakhir Babylon sebelum ditaklukan oleh Cyrus Agung
+Dia sangat meminati sejarah peradaban Babylon dan telah menemukan kuil Naram-Sin yang dibangun 2200 tahun sebelum masa pemerintahannya
+Pada zaman pemerintahan Julius Caesar, barang artefak seperti tempayan, senjata purba, dan perunggu merupakan beberapa hasil penemuan tentara Romawi semasa mengeledah kuburan kuno di tanah-tanah jajahan mereka seperti di Yunani dan Italia
+Suetonis mencatatkan bahwa kegiatan pengumpulan barangan purba oleh Maharaja Augustus Caesar
+Sementara itu, Strabo mengatakan bahawa Julius Caesar telah mendirikan daerah jajahan Romawi untuk tentara-tentaranya di Corinth
+Setelah itu, kekayaan yang terdapat di dalam kuburan lama telah dijual kepada kolektor Romawi yang menghargai barang bersejarah Yunani
+Pada abad ke-14 hingga 17 Masehi, 'Cabinets of Curiosity' menjadi puncak minat publik terutama raja-raja monarki seperti Rudolf II, kaisar Romawi (memerintah dari tahun 1576–1612), Ferdinand II, Archduke of Austria sedangkan dua koleksi barang yang terkenal adalah milik Ole Worm (15881654) dan Athanasius Kircher (1602–1680)
+Selama abad ke-15, minat yang tumbuh untuk mengumpulkan kekayaan dimulai di Italia dan berkembang di bawah pemerintahan para pendeta seperti Sixtus IV (1471–1484)
+Alexander VI, sebaliknya, mulai melakukan eksplorasi untuk menambah jumlah koleksinya
+Hal itu telah menjadikan aktivitas sebagai budaya di antara orang kaya, pendeta dan orang-orang gereja dan ini menandai Zaman Reformasi atau 'Dilettanti' (kegembiraan dalam bahasa Italia)
+Zaman arkeologi prasejarah (1820–1920) 
+Arkeologi prasejarah berkembang di Eropa dan Amerika Serikat
+Bidang kepurbakalaan dewasa ini lebih menitikberatkan pada penggambaran dan rekonstruksi kehidupan lampau serta memandang budaya secara normatif
+Hal tersebut juga diperkuat dengan adanya banyak teori yang dapat digunakan di lapangan
+Singkatnya, sejarah perkembangan arkeologi saat ini lebih pada konstruksi dan penguatan metode penelitian sebagai hasil dari teori-teori yang dikumpulkan dari berbagai cabang
+Hal ini menunjukkan bahwa arkeologi merupakan bidang multidisiplin
+Dari disiplin geologi, gagasan lapisan tanah dipelopori oleh James Hutton sedangkan Theory of Uniformity oleh Charles Lyell digunakan untuk mempelajari perkembangan arkeologi manusia
+Hal ini juga membuktikan bahwa pendapat Injil pada masa itu tidak akurat karena bagi mereka, keberadaan manusia adalah 4002 SM tetapi menurut studi geologi, umur bumi jauh lebih tua dari waktu yang dikemukakan oleh Injil
+Sistem Tiga Zaman yang diperkenalkan oleh Christian Jurgensen Thompsen telah memfasilitasi pembagian waktu berdasarkan artefak yaitu Zaman Batu, Zaman Perunggu dan Zaman Besi
+Namun, Jacques Boucher de Perthes pada tahun 1841 sebelumnya menganjurkan gagasan bahwa arkeologi manusia jauh lebih awal dari 6004 tahun
+Dia juga salah satu tokoh yang berpendapat bahwa arkeologi sejarah dapat dipetakan menurut periode geologi
+Hasilnya, studi stratigrafi dikembangkan lebih lanjut oleh William Smith di Kents Cavern, Inggris
+Teori Evolusi Charles Darwin dicetuskan awalnya dari matlamat ingin mengkaji kepurbakalaan manusia
+Teorinya perihal asas mengenai proses evolusi manusia daripada spesis primat primitf kepada manusia modern dan dibukukan pada tahun 1871,The Descent of Man, yang sehingga kini terkesan dalam kajian asal usul manusia
+Idea beliau juga menyebabkan kajian terhadap kepurbakalaan manusia dilakukan berdasarkan tinggalan kebudayaan
+Selama ini pula, arkeologi tua berkontribusi banyak pada perkembangan bidang tersebut
+Di antaranya adalah teknik untuk memahami hieroglif dari studi Batu Rosetta oleh Jean-Francois Champollion, penemuan patung besar Asiria dan perpustakaan tulisan paku  di Kuyunjik oleh Paul Emile Botta, Austen Henry Layard dan Henry Rawlinson, penemuan dan studi tentang sisa-sisa budaya Maya di Yucatan, Meksiko oleh John Lloyd Stephen, penggalian situs Awamoa di Selandia Baru oleh Walter Mantell pada tahun 1852 dan yang terpenting, teknik penggalian sistematis oleh Jenderal August Lane-Fox Pitt-Rivers di Wor Barrow, Cranborne Chase di selatan Inggris
+Perkembangan terkini juga telah menyaksikan munculnya banyak museum dan kelompok penelitian arkeologi, seperti British Archaeological Association (1844), Romisch-Germanisches Zentralmuseum (1852), Smithsonian Institution, Washington DC (1855), Peabody Museum, Harvard (1866), Egypt Exploration Society
+(1882), Museum Naturhistorisches, Wina (1882), dan Museum fur Volkerkunde, Berlin (1886)
+Zaman arkeologi kuno (1920–1960) 
+Arkeologi kuno atau yang dikenal dengan arkeologi tradisional merupakan era dimana lebih banyak perbaikan dari sudut pandang teoritis dan metodologis
+Penggalian juga dilakukan dan temuan penting juga ditemukan dan dicatat, seperti penemuan makam Tutankhamun, penguburan Ur di Chalees dan gua prasejarah Lascaux
+Teknik survei seperti aplikasi fotografi dikembangkan oleh OGS Crawford sedangkan dalam hal teknik penggalian, mereka lebih teliti dan lebih baik dari sebelumnya dalam hal penggalian, pencatatan, ilustrasi dan interpretasi yang dipopulerkan oleh Mortimer Wheeler di situs penggalian di Inggris selatan dan utara Prancis  antara 1934 hingga 1937
+Lebih banyak penelitian ilmiah mulai dilakukan dalam metodologi penelitian terutama dalam proyek penggalian di Inggris dan Prancis
+Lennart Von Post telah mengembangkan teknik rekonstruksi tumbuhan purba berdasarkan studi serbuk sari pada tahun 1930-an
+Teknik ini diperkenalkan lebih lanjut oleh Grahame Clark di Inggris, termasuk pendekatan aspek ekonomi yang digunakan dalam pemahaman masyarakat prasejarah pada tahun 1949 hingga 1951 di situs Star Carr, Yorkshire, Inggris bagian utara
+Setelah Perang Dunia II, metode penanggalan radiokarbon pertama kali diperkenalkan oleh Willard Libby
+Penanggalan menggunakan karbon-14 ini mengubah banyak informasi tentang masa lalu dan ini dapat dilihat di situs Perunggu Aegaen di Vinca, Beograd yang sebelumnya dianggap sebagai situs dari periode Neolitik Akhir dari tahun 1908 hingga 1912
+Metode ini divalidasi dan diterima pada tahun 1970
+Zaman Arkeologi Baru (1960–2000) 
+Arkeologi baru diperkenalkan oleh Lewis Binford, seorang arkeolog asal Amerika Serikat dan David Clarke dari Inggris pada pertengahan 1960-an
+Perkembangan di Indonesia 
+Di Indonesia, perkembangan arkeologi dimulai dari lembaga-lembaga yang bergerak di bidang kebudayaan, seperti Koninklijk Bataviaasch Genootschap van Kunsten en Wetenschappen yang kemudian di Jakarta mendirikan museum tertua, sekarang menjadi Museum Nasional Indonesia
+Lembaga pemerintah pada masa Kolonial yang bergerak di bidang arkeologi adalah Oudheidkundige Dienst yang banyak membuat survei dan pemugaran atas bangunan-bangunan purbakala terutama candi
+Pada masa Kemerdekaan, lembaga tersebut menjadi Dinas Purbakala hingga berkembang sekarang menjadi berbagai lembaga seperti Balai Pelestarian Peninggalan Purbakala dan Balai Arkeologi yang tersebar di daerah-daerah dan Direktorat Purbakala serta Pusat Penelitian dan Pengembangan Arkeologi Nasional di Jakarta
+Di samping itu, terdapat 6 (enam) perguruan tinggi yang membuka jurusan arkeologi untuk mendidik tenaga sarjana di bidang arkeologi
+Perguruan-perguruan tinggi tersebut adalah Universitas Indonesia (Departemen Arkeologi, Fakultas Ilmu Pengetahuan Budaya), Universitas Gadjah Mada (Departemen Arkeologi, Fakultas Ilmu Budaya), Universitas Hasanuddin (Departemen Arkeologi, Fakultas Ilmu Budaya), Universitas Udayana (Jurusan Arkeologi, Fakultas Sastra dan Budaya), Universitas Jambi (Jurusan Arkeologi, Fakultas Ilmu Budaya), dan Universitas Haluoleo (Jurusan Arkeologi, Fakultas Ilmu Budaya)
+Ahli arkeologi Indonesia terhimpun dalam Ikatan Ahli Arkeologi Indonesia atau IAAI
+Tokoh-tokoh arkeologi Indonesia yang terkenal antara lain adalah R
+Soekmono yang mengepalai pemugaran Candi Borobudur, dan R
+Soejono, yang merupakan pendiri dan ketua Ikatan Ahli Arkeologi Indonesia pertama dan mantan kepala Pusat Penelitian Arkeologi Nasional
+Disiplin Arkeologi Indonesia masih secara kuat diwarnai dengan pembagian kronologis, yaitu periode Prasejarah, periode Klasik (zaman Hindu-Buddha), periode Islam, serta periode Kolonial
+Oleh karena itu, dalam arkeologi Indonesia dikenal spesialisasi menurut periode, yaitu Arkeologi Prasejarah, Arkeologi Klasik, Arkeologi Islam, serta Arkeologi Kolonial
+Satu keistimewaan dari arkeologi Indonesia adalah masuknya disiplin Epigrafi, yang menekuni pembacaan prasasti kuno
+Pada perkembangan sekarang telah berkembang minat-minat khusus seperti etnoarkeologi, arkeologi bawah air, dan arkeometri
+Terdapat pula sub-disiplin yang berkembang karena persinggungan dengan ilmu lain, seperti Arkeologi Lingkungan atau Arkeologi Ekologi, Arkeologi Ekonomi, Arkeologi Seni, Arkeologi Demografi, dan Arkeologi Arsitektur
+Catatan
+
+Referensi
+
+Lihat pula 
+ Candi
+ Museum
+ Prasasti
+ Prasasti Nusantara
+ Taman Arkeologi Ramat Rachel
+ Pemalsuan karya seni
+ Daftar arkeolog
+ Arkeologi maritim
+
+Pranala luar 
+  Arkeologi Indonesia - situs arkeologi Indonesia 
+  Arkeologi Palembang - situs balai arkeologi Palembang
+Antropologi adalah ilmu tentang manusia
+Antropologi berasal dari kata Yunani άνθρωπος (baca: anthropos) yang berarti "manusia" atau "orang", dan logos yang berarti "wacana" (dalam pengertian "bernalar", "berakal") atau secara etimologis antropologi berarti ilmu yang mempelajari manusia
+Dalam melakukan kajian terhadap manusia, antropologi mengedepankan dua konsep penting yaitu: Holistik dan Komparatif
+Karena itu kajian antropologi sangat memperhatikan aspek sejarah dan penjelasan menyeluruh untuk menggambarkan manusia melalui pengetahuan ilmu sosial ilmu hayati (alam), dan juga humaniora
+Antropologi bertujuan untuk lebih memahami dan mengapresiasi manusia sebagai entitas biologis homo sapiens dan makhluk sosial dalam kerangka kerja yang interdisipliner dan komprehensif
+Oleh karena itu, antropologi menggunakan teori evolusi biologi dalam memberikan arti dan fakta sejarah dalam menjelaskan perjalanan umat manusia di bumi sejak awal kemunculannya
+Antropologi juga menggunakan kajian lintas-budaya dalam menekankan dan menjelaskan perbedaan antara kelompok-kelompok manusia dalam perspektif material budaya, perilaku sosial, bahasa, dan pandangan hidup
+Dengan orientasinya yang holistik, antropologi dibagi menjadi empat cabang ilmu yang saling berkaitan, yaitu: Antropologi Biologi, Antropologi Sosial Budaya, Arkeologi, dan Linguistik
+Keempat cabang tersebut memiliki kajian-kajian konsentrasi tersendiri dalam kekhususan akademik dan penelitian ilmiah, dengan topik yang unik dan metode penelitian yang berbeda-beda
+Antropologi lahir atau berawal dari ketertarikan orang-orang Eropa pada ciri-ciri fisik, adat istiadat, dan budaya etnis-etnis lain yang berbeda dari masyarakat yang dikenal di Eropa
+Pada saat itu kajian antropologi lebih memusatkan pada penduduk yang merupakan masyarakat tunggal, tunggal dalam arti kesatuan masyarakat yang tinggal di suatu kawasan geografis yang sama, memiliki ciri fisik dan bahasa yang digunakan serupa, serta cara hidup yang sama
+Namun demikian dalam perkembangannya, ilmu antropologi kemudian tidak lagi hanya mempelajari kelompok manusia tunggal yang mendiami suatu wilayah geografis yang sama
+Kajian-kajian antropologi mengenai isu-isu migrasi misalnya kemudian melahirkan penelitian-penelitian etnografis multi-situs
+Hal ini terjadi karena dalam perkembangannya, pergerakan manusia baik dalam satu kawasan regional tertentu hingga dalam cakupan global adalah fenomena yang semakin umum terjadi
+Pengertian Antropologi menurut para ahli 
+
+Conrad Phillip Kottak
+Antropologi adalah ilmu yang mempelajari keragaman manusia secara holistik meliputi aspek sosial budaya, biologis, kebahasaan dan lingkungannya dalam dimensi waktu lampau, saat ini, dan di masa yang akan datang
+Kottak membagi antropologi dalam empat subdisiplin, yaitu: antropologi sosial budaya, arkeologi, antropologi biologi dan linguistik antropologi
+Hunter
+Antropologi adalah ilmu yang lahir dari keingintahuan yang tidak terbatas tentang umat manusia
+KoentjaraningratAntropologi adalah ilmu yang mempelajari umat manusia pada umumnya dengan mempelajari aneka warna, bentuk fisik masyarakat serta kebudayaan yang dihasilkan
+HavilandAntropologi adalah studi tentang umat manusia, berusaha menyusun generalisasi yang bermanfaat tentang manusia dan perilakunya serta untuk memperoleh pengertian yang lengkap tentang keanekaragaman manusia
+Percabangan Antropologi
+Antropologi merupakan disiplin ilmu yang luas di mana humaniora, sosial, dan ilmu pengetahuan alam digabung dalam menjelaskan apa itu manusia dan artinya menjadi manusia
+Antropologi dibangun berdasarkan pengetahuan dari ilmu alam, termasuk penemuan tentang asal usul dan evolusi Homo sapiens, ciri-ciri fisik manusia, perilaku manusia, variasi di antara berbagai kelompok manusia, bagaimana masa lalu evolusi Homo sapiens telah memengaruhi organisasi dan budaya sosial
+Serta dari ilmu-ilmu sosial, antropologi memelajari organisasi hubungan manusia sosial dan budaya, sistem keturunan dan hubungan kekerabatan, spiritualitas dan religi, lembaga, konflik sosial, dan lain-lain
+Antropologi awal berasal dari Yunani klasik dan Persia yang memelajari dan mencoba untuk memahami keragaman budaya yang dapat diamati
+Pada saat ini, antropologi (akhir abad ke-20) telah menjadi sentral dalam pengembangan beberapa bidang interdisipliner baru seperti ilmu kognitif, studi globalisasi, genetik, dan berbagai penelitian etnis
+Secara garis besar antropologi terdiri dari:
+
+Antropologi Biologi/Fisik 
+Antropologi Biologi atau juga disebut Antropologi Fisik merupakan cabang ilmu antropologi yang memelajari manusia dan primata bukan manusia (non-human primates) dalam arti biologis, evolusi, dan demografi
+Antropologi Biologi/Fisik memfokuskan pada faktor biologis dan sosial yang memengaruhi (atau yang menentukan) evolusi manusia dan primata lainnya, yang menghasilkan, mempertahankan, atau mengubah variasi genetik dan fisiologisnya pada saat ini
+Antropologi Biologi dibagi lagi menjadi beberapa cabang ilmu, diantaranya yaitu:
+ Paleoantropologi adalah ilmu yang memelajari asal usul manusia dan evolusi manusia melalui bukti fosil-fosil
+Somatologi adalah ilmu yang memelajari keberagaman ras manusia dengan mengamati ciri-ciri fisik
+Bioarkeologi adalah ilmu tentang kebudayaan manusia yang lampau dengan melalui analisis sisa-sisa (tulang) manusia yang biasa ditemukan dalam situs-situs arkeologi
+Ekologi Manusia adalah studi tentang perilaku adaptasi manusia pada lingkungannya (mengumpulkan makanan, reproduksi, ontogeni) dengan perspektif ekologis dan evolusi
+Studi ekologi manusia juga disebut dengan studi adaptasi manusia, atau studi tentang respon adaptif manusia (perkembangan fisik, fisiologi, dan genetik) pada tekanan lingkungan dan variasinya
+Paleopatologi adalah studi penyakit pada masa purba (kuno)
+Studi ini tidak hanya berfokus pada kondisi patogen yang diamati pada tulang atau sisa-sisa jaringan (misalnya pada mumi), tetapi juga pada gangguan gizi, variasi morfologi tulang, atau juga bukti-bukti stres pada fisik
+Antropometri adalah ilmu yang memelajari dan mengukur variasi fisik manusia
+Antropometri pada awalnya digunakan sebagai alat analisis untuk mengidentifikasi sisa-sisa fosil kerangka manusia purba atau hominid dalam rangka memahami variasi fisik manusia
+Pada saat ini, antropometri berperan penting dalam desain industri, desain pakaian, desain industrial ergonomis, dan arsitektur di mana data statistik tentang distribusi dimensi tubuh dalam populasi digunakan untuk mengoptimalkan produk yang akan digunakan konsumen
+Osteologi/osteometri adalah ilmu tentang tulang yang memelajari struktur tulang, elemen-elemen pada kerangka, gigi, morfologi mikrotulang, fungsi, penyakit, patologi, dsb
+Osteologi digunakan dalam menganalisis dan mengidentifikasi sisa-sisa tulang (baik kerangka utuh mau pun yang telah menjadi serpihan) untuk menentukan jenis kelamin, umur, pertumbuhan dan perkembangannya, sebab kematian, dan lain sebagainya dalam konteks biokultural
+Primatologi adalah ilmu tentang primata bukan manusia (non-human primates)
+Primatologi mengkaji perilaku, morfologi, dan genetik primata yang berpusat pada homologi dan analogi dalam mengambil kesimpulan kenapa dan bagaimana ciri-ciri manusia berkembang dalam primata
+Antropologi Forensik adalah ilmu terapan antropologi dalam ruang legal (hukum), biasanya menggunakan perspektif dan keahlian ekologi manusia, paleopatologi, dan osteologi dalam kasus-kasus kriminal luar biasa (FBI, CIA, dan militer) untuk menganalisis kondisi korban yang sudah tidak utuh (terbakar, rusak, terpotong-terpotong karena mutilasi, atau sudah tidak dikenali lagi) atau dalam tahap dekomposisi lanjut (sudah menjadi kerangka tulang)
+Antropologi Molekuler adalah bidang ilmu yang memelajari evolusi, migrasi, dan persebaran manusia di bumi melalui analisis molekuler
+Biasanya menggunakan perbandingan sekuens DNA (mtDNA, Kromosom Y, dan Autosom) dan protein dalam melihat variasi populasi dan hubungan antar atau inter-populasi dalam menentukan suatu populasi masuk ke dalam haplogrup tertentu atau berasal dari wilayah mana (geographical origin)
+Antropologi Sosial Budaya 
+Antropologi sosial merupakan studi yang mempelajari hubungan antara orang-orang dan kelompok
+Sementara Antropologi Budaya merupakan studi komparasi bagaimana orang-orang memahami dunia di sekitar mereka dengan cara yang berbeda-beda
+Antropologi Sosial berkaitan erat dengan sosiologi dan sejarah yang bertujuan mencari pemahaman struktur sosial dari suatu kelompok sosial yang berbeda seperti subkultur, etnik, dan kelompok minoritas
+Antropologi Budaya lebih berhubungan dengan filsafat, literatur atau sastra, dan seni tentang bagaimana suatu kebudayaan memengaruhi pengalaman seseorang (diri sendiri) dan kelompok, memberikan kontribusi untuk pemahaman yang lebih lengkap terhadap pengetahuan, adat istiadat, dan pranata masyarakat
+Dalam praktiknya tidak ada perbedaan yang sangat mencolok antara Antropologi Sosial dan Antropologi Budaya, dan bahkan sering saling tumpang tindih di antara keduanya
+Prehistori adalah ilmu yang mempelajari sejarah penyebaran dan perkembangan semua kebudayaan manusia di bumi sebelum manusia mengenal tulisan
+Etnolinguistik antropologi adalah ilmu yang mempelajari pelukisan tentang ciri dan tata bahasa dan beratus-ratus bahasa suku-suku bangsa yang ada di bumi
+Etnologi adalah ilmu yang mempelajari asas kebudayaan manusia di dalam kehidupan masyarakat suku bangsa di seluruh dunia
+Etnopsikologi adalah ilmu yang mempelajari kepribadian bangsa serta peranan individu pada bangsa dalam proses perubahan adat istiadat dan nilai universal dengan berpegang pada konsep psikologi
+Antropologi Psikologis 
+Filsafat antropologi dahulu dikenal sebagai filsafat psikologis yang dapat diartikan sebagai sebuah disiplin filsafat yang berkembang pada sekitar abad ke-18 dengan tujuan untuk membuktikan gagasan atau pemikiran tentang kapasitas konseptual pikiran, kehendak bebas, dan jiwa spiritual
+Filsafat ini adalah perkembangan dari psikologi rasional yang dipelopori oleh Christian von Wolff
+Psikologi rasional merupakan ilmu yang mempelajari tentang teori-teori metafisika atas pikiran dan jiwa serta dapat mampu menjelaskan terkait psikologi empris yang terbatas hanya pada jiwa yang dapat diamati atau observasi saja
+Adapun beberapa ilmu alam yang memengaruhi kajian psikologis tentang jiwa tetapi menjauhkannya dari pertanyaan yang berkaitan dengan teori-teori metafisika
+Banyak kritik yang muncul terhadap filsafat psikologi salah satunya datang dari Kant yang berpendapat bahwa kesadaran dari individu yang berpikir bukanlah sebagai kondisi realitas yang terjadi
+Individu tidak dapat mencapai identitas dirinya hanya dengan melakukan proses berpikir saja tetapi harus menggali dari diri sendiri lewat introspeksi sebagaimana dari teori-teori filsafat psikologi, kita juga harus mengamati sisi-sisi kemanusiaan, termasuk sejarah, karya-karya literatur, dan budaya bangsa lain
+Kritik dan saran dari Kant inilah yang mengawali perubahan pendekatan dari filsafat psikologi atas jiwa menjadi filsafat antropologi psikologis yang cakupannya menjadi lebih luas
+Metode yang digunakan dalam studi antropologi psikologis adalah menggunakan konsepsi psikologi bahwa watak atau karakter individu dibentuk dari pola ash yang didapatkan dari orang tua, keluarga, dan lingkungannya sewaktu masih kecil
+Studi antropologi psikologis terkait fenomena psikologis dengan menggunakan istilah karakter tidak terlalu diminati oleh para peneliti, sementara yang paling sering muncul dalam penelitian adalah istilah kepribadian, atau dalam konsep generik disebut dengan culture and personality
+Kedua istilah tersebut masih mengarah kepada kondisi psikologis manusia dimana karakter dapat disamakan dengan istilah kepribadian dan dapat dikatakan bahwa karakter tergambar dari kepribadian individu
+Dalam memahami fenomena karakter dalam suatu masyarakat individu harus melihat dari sudut pandang antropologi psikologis
+Proses membentuk dan mengembangkan karakter suatu masyarakat berfokus pada perkembangan dan kondisi psikologis dari manusia yang hidup dalam masyarakat tersebut serta pengalaman individu dan lingkungan sosial menjadi sebuah rangkaian proses yang berkontribusi kepada pembentukan karakter itu sendiri
+Kajian antropologi psikologis menjadi penghubung antara studi tentang kebudayaan dan kepribadian dalam menjelaskan suatu kelompok masyarakat atau suku bangsa
+Kajian tentang karakter dalam masyarakat pada studi-studi antropologi dimasukkan ke dalam kajian antropologi psikologi dengan memfokuskan kepada konsep utama, yakni kepribadian
+Terbentuknya karakter masyarakat berada dalam konteks kebudayaan suatu masyarakat dapat membetuk pula kepribadian tetapi sangat bergantung kepada proses pembelajaran dalam perilaku individu (learned behaviors) yang mendukung kebudayaan tersebut
+Faktor yang memengaruhi pandangan antropologi dari sudut pandang antropologi psikologis adalah individu dapat memilih kebudayaan sendiri saat dimensi psikologisnya sesuai dengan kebudayaan tersebut
+Mengenai pendekatan sistem dalam antropologi psikologis, yaitu perilaku individu sebagai masalah sosial yang bersumber dari sistem sosial
+Individu dapat menjadi atau berperilaku buruk/jelek apabila masuk ke dalam lingkungan masyarakat yang buruk pula
+Pada umumnya masyarakat yang mengalami gejala disorganisasi sosial, norma dan nilai sosial menjadi lemah, sehingga dapat mengakibatkan terjadinya berbagai bentuk penyimpangan perilaku
+Penyimpangan tingkah laku atau pelanggaran terhadap norma-norma yang ada disebabkan oleh berbagai faktor baik faktor pribadi, faktor keluarga yang merupakan lingkungan utama, maupun faktor lingkungan sekitar yang secara potensial dapat membentuk perilaku individu
+Dalam kasus krisis identitas yang dialami individu tidak hanya berdampak psikologis, tetapi juga berpengaruh dalam perilaku sosial mereka
+Akibatnya, muncul hambatan-hambatan dalam melakukan hubungan sosial sehingga umumnya dalam melakukan hubungan sosial secara lebih luas, individu akan sulit membuat dirinya membaur ke dalam struktur sosial yang ada dalam masyarakat
+Pada model pendekatan psikosomatik dalam aliran psikologi, penyakit akan berkembang mengikuti hubungan antara fisik dan mental yang saling memperkuat satu sama lain melalui sistem timbal balik
+Psikosomatis ditunjukkan oleh hubungan jiwa dan badan, sehingga proses psikologis sangat berperan penting
+Aspek-aspek psikologis seperti kepercayaan dan pola pikir yang tidak sehat akan berpengaruh pada munculnya berbagai penyakit fisik
+Pendekatan tersebut sering disebut sebagai pendekatan biopsikososial, yaitu suatu konsep yang menjelaskan bahwa terdapat interaksi antara kondisi biologis, psikologis, dan sosial untuk memahami penyakit dan proses sakit yang dialami oleh individu
+Kondisi sakit tidak disebabkan oleh faktor biologis saja, melainkan juga faktor psikologis dan lingkungan sosial yang ada disekitar individu seperti keluarga dan kelompok masyarakat
+Dalam ilmu antropologi terdapat salah satu fokus kajian tentang perilaku komunikasi khususnya etnografi komunikasi yang diartikan sebagai perilaku yang terbentuk dari tiga integrasi keterampilan yang dimiliki oleh setiap individu sebagai makhluk sosial yaitu keterampilan linguistik, keterampilan interaksi, dan keterampilan budaya
+Perilaku komunikasi menuntut adanya suatu bentuk penguasaan dari beberapa keterampilan dan kompetensi, baik dalam bentuk keterampilan linguistik atau bahasa, keterampilan berinteraksi, dan keterampilan budaya dalam berperilaku dari individu
+Perilaku komunikasi dipahami sebagai bentuk integrasi dari dua kata, yaitu perilaku (behavior) dan komunikasi
+Perilaku atau yang disebut dengan istilah aktivitas diartikan sebagai bagian dari konsep stimulus dan respons dalam teori psikologi
+Kata perilaku juga dapat diartikan sebagai sebuah perbuatan yang dapat dibagi menjadi dua macam seperti perbuatan terbuka (overt) dan tertutup (covert)
+Perilaku yang terbuka adalah perilaku yang dapat diamati secara langsung melalui pancaindera
+Perilaku tertutup adalah perilaku yang tidak dapat diamati secara langsung
+Berdasar pada pemahaman dalam ruang lingkup kajian psikologi, perilaku komunikasi merupakan bagian dari perilaku sosial
+Perilaku komunikasi pada individu dipahami sebagai fungsi interaksi atas masukan dari situasi sosial dan karakteristik individual
+Situasi sosial yang dimaksud adalah segala sesuatu yang dapat memengaruhi perilaku individu yang bersifat eksternal dan lebih diartikan sebagai faktor-faktor yang berasal dari luar diri individu atau disebut dengan faktor lingkungan
+Faktor lingkungan dalam klasifikasinya dapat dibagi menjadi dua bagian, lingkugan fisik dan lingkungan sosial
+Sejarah 
+
+Seperti halnya sosiologi, antropologi sebagai sebuah ilmu juga mengalami tahapan-tahapan dalam perkembangannya
+Koentjaraningrat menyusun perkembangan ilmu Antropologi menjadi empat fase sebagai berikut:
+
+Fase Pertama (Sebelum tahun 1800-an) 
+
+Sekitar abad ke-15-16, bangsa-bangsa di Eropa mulai berlomba-lomba untuk menjelajahi dunia
+Mulai dari Afrika, Amerika, Asia, hingga ke Australia
+Dalam penjelajahannya mereka banyak menemukan hal-hal baru
+Mereka juga banyak menjumpai suku-suku yang asing bagi mereka
+Kisah-kisah petualangan dan penemuan mereka kemudian mereka catat di buku harian ataupun jurnal perjalanan
+Mereka mencatat segala sesuatu yang berhubungan dengan suku-suku asing tersebut
+Mulai dari ciri-ciri fisik, kebudayaan, susunan masyarakat, atau bahasa dari suku tersebut
+Bahan-bahan yang berisi tentang deskripsi suku asing tersebut kemudian dikenal dengan bahan etnografi atau deskripsi tentang bangsa-bangsa
+Bahan etnografi itu menarik perhatian pelajar-pelajar di Eropa
+Kemudian, pada permulaan abad ke-19 perhatian bangsa Eropa terhadap bahan-bahan etnografi suku luar Eropa dari sudut pandang ilmiah, menjadi sangat besar, sehingga timbul usaha-usaha untuk mengintegrasikan seluruh himpunan bahan etnografi tersebut
+Oleh sebab itu juga, pada fase pertama ini ilmu antropologi sangat identik dengan ilmu etnografi
+Fase Kedua (tahun 1800-an) 
+Pada fase ini, bahan-bahan etnografi tersebut telah disusun menjadi karangan-karangan berdasarkan cara berpikir evolusi masyarakat pada saat itu
+masyarakat dan kebudayaan berevolusi secara perlahan-lahan dan dalam jangka waktu yang lama
+Mereka menganggap bangsa-bangsa selain Eropa sebagai bangsa-bangsa primitif yang tertinggal, dan menganggap Eropa sebagai bangsa yang tinggi kebudayaannya
+
+Pada fase ini, Antopologi bertujuan akademis dan mulai berkembang sebagai studi kontemporer mengenai ras manusia, anatomi manusia, sejarah pemukiman manusia, klasifikasi bahasa serta perbandingan antara masyarakat primitif dan kuno
+mereka mempelajari masyarakat dan kebudayaan primitif dengan maksud untuk memperoleh pemahaman tentang tingkat-tingkat sejarah penyebaran kebudayaan manusia
+Fase Ketiga (awal abad ke-20) 
+
+Pada fase ini, negara-negara di Eropa berlomba-lomba membangun koloni di benua lain seperti Asia, Amerika, Australia dan Afrika
+Dalam rangka membangun koloni-koloni tersebut, muncul berbagai kendala seperti serangan dari bangsa asli, pemberontakan-pemberontakan, cuaca yang kurang cocok bagi bangsa Eropa serta hambatan-hambatan lain
+Dalam menghadapinya, pemerintahan kolonial negara Eropa berusaha mencari-cari kelemahan suku asli untuk kemudian menaklukannya
+Untuk itulah mereka mulai mempelajari bahan-bahan etnografi tentang suku-suku bangsa di luar Eropa, mempelajari kebudayaan dan kebiasaannya, untuk kepentingan pemerintah kolonial
+Fase Keempat (setelah tahun 1930-an) 
+
+Pada fase ini, Antropologi berkembang secara pesat
+Kebudayaan-kebudayaan suku bangsa asli yang di jajah bangsa Eropa, mulai hilang akibat terpengaruh kebudayaan bangsa Eropa
+Pada masa ini pula terjadi sebuah perang besar di Eropa, Perang Dunia II
+Perang ini membawa banyak perubahan dalam kehidupan manusia dan membawa sebagian besar negara-negara di dunia kepada kehancuran total
+Kehancuran itu menghasilkan kemiskinan, kesenjangan sosial, dan kesengsaraan yang tak berujung
+Namun pada saat itu juga, muncul semangat nasionalisme bangsa-bangsa yang dijajah Eropa untuk keluar dari belenggu penjajahan
+Sebagian dari bangsa-bangsa tersebut berhasil mereka
+Namun banyak masyarakatnya yang masih memendam dendam terhadap bangsa Eropa yang telah menjajah mereka selama bertahun-tahun
+Proses-proses perubahan tersebut menyebabkan perhatian ilmu antropologi tidak lagi ditujukan kepada penduduk pedesaan di luar Eropa, tetapi juga kepada suku bangsa di daerah pedalaman Eropa seperti suku bangsa Soami, Flam dan Lapp
+Di Indonesia 
+Sebelum Perang Dunia II, studi antropologi di Indonesia banyak dilakukan oleh para cendekiawan Belanda di universitas-universitas atau institusi lain
+Beberapa karya yang dihasilkan adalah penelitian hukum adat oleh C
+Prins serta pengembangan materi antropologi Indonesia oleh R
+de Josselin de Jong, dan Koentjaraningrat
+Setelah kemerdekaan Indonesia, para antropolog Belanda tidak lagi melanjutkan studinya di Indonesia
+Posisi mereka banyak digantikan oleh antropolog dari Amerika Serikat
+Hal ini umum mengingat tingginya ketertarikan cendekiawan mereka pada Asia Tenggara pascaperang
+Terdapat setidaknya tiga institusi penting di Amerika Serikat yang menjadi pusat penelitian antropologi Indonesia, yaitu Universitas Cornell, Institut Teknologi Massachusetts, dan Universitas Yale
+Universitas Indonesia pertama kali membuka antropologi sebagai mata kuliah tambahan di Fakultas Hukum dan di Fakultas Sastra pada awal 1950-an
+Pada saat itu, terdapat dua pandangan di antara para akademisi
+Yang pertama lebih menyukai sosiologi sementara yang lain lebih menyukai antropologi
+Akademisi yang lebih menyukai sosiologi berpendapat bahwa antropologi tidak sesuai untuk negara berkembang dan didasarkan pada kepentingan kolonial
+Yang menyukai antropologi menganggap antropologi penting dalam mengamati keragaman kelompok etnik di Indonesia
+Pada tahun 1956, dua orang Indonesia yang menimba ilmu antropologi di Belanda dan Amerika Serikat merencanakan pendirian program studi Antropologi di Fakultas Sastra Universitas Indonesia
+Mulai tahun ajaran 1983-84, Prodi  Antropologi dipindahkan ke Fakultas Ilmu Sosial
+Pada tahun 1962, berdiri Prodi Antropologi di Universitas Gadjah Mada dan di Universitas Cenderawasih
+Menyusul pendirian prodi baru pada tahun 1964 di Universitas Sam Ratulangie dan tahun 1969 di Universitas Udayana
+Lihat pula 
+ Kanibalisme
+ Sosiologi
+ Kebudayaan
+ Akulturasi
+ Integrasi
+ Suku-suku di Indonesia
+ Daftar antropolog Indonesia
+ Antropologi biologis
+ Antropologi budaya
+ Antropologi psikologis
+ Antropologi linguistik
+ Psikologi sosial
+ Diskriminasi sosial dan budaya
+
+Bacaan lebih lanjut
+
+Kamus dan ensiklopedia
+
+Catatan lapangan dan memoar
+
+Sejarah
+Buku teks dan karya teoretis utama 
+
+ Teori kelulusan Carneiro
+
+Referensi
+
+Daftar Pustaka
+
+Pranala luar 
+ Mapping Transdisciplinarity in Human Sciences pdf
+ Fundamental Theory of Anthropology ppt
+Analisis leksikal (bahasa Inggris: lexical analysis) adalah sebuah proses yang mendahului parsing
+Ia menerima masukan serangkaian karakter (seperti dalam dokumen plain-text atau source code) dan menghasilkan deretan simbol yang masing-masing dinamakan token; proses parsing akan lebih mudah dilakukan bila inputnya sudah berupa token
+Analisis leksikal terdiri dari dua tahap
+Tahap pertama adalah pemindaian (scanning); scanner biasanya dibuat berdasarkan prinsip Finite State Machine ("mesin dengan jumlah keadaan terbatas")
+Pada tahap ini, scanner akan membaca input karakter-ke-karakter, mengubah keadaannya sendiri berdasarkan karakter yang tengah dibaca
+Setiap kondisi final (input dianggap valid) akan dicatat, bersama dengan lokasi input
+Pada akhirnya scanner akan menemui keadaan penolakan, yang tidak akan berubah dengan input karakter apapun
+Deteksi rekursi semacam ini akan mengakhiri proses pemindaian dan memindahkan keadaan scanner ke keadaan final terakhir, dan karenanya menyimpan informasi jenis dan besar leksem valid yang terpanjang di dalam input
+Namun lexeme tersebut belum punya nilai semantik apapun; pemberian nilai semantik pada setiap unit leksikal adalah tugas dari evaluator yang memeriksa semua karakter setiap lexeme dan memberinya nilai tertentu
+Saat sebuah lexeme telah memiliki informasi mengenai tipe dan nilainya, ia dapat secara valid disebut sebagai token
+Analisis leksikal membuat pekerjaan parser jadi lebih mudah; daripada membangun nama setiap fungsi dan variabel dari karakter-karakter yang menyusunnya, dengan analisis leksikal, parser cukup hanya berurusan dengan sekumpulan token dan nilai sintaksis masing-masing
+Terlepas dari efisiensi pemrograman yang dapat dicapai dengan penggunaannya, proses kerja analisis leksikal yang membaca lebih dari sekali setiap karakter dari input yang diberikan menjadikan penganalisis leksikal sebagai sub-sistem yang paling intensif melakukan komputasi, terutama bila digunakan dalam sebuah kompilator
+Bahasa Indonesia adalah bahasa nasional dan resmi di seluruh wilayah Indonesia
+Ini merupakan bahasa komunikasi resmi, diajarkan di sekolah-sekolah, dan digunakan untuk penyiaran di media elektronik dan digital
+Sebagai negara dengan tingkat multilingual (terutama trilingual) teratas di dunia, mayoritas orang Indonesia juga mampu bertutur dalam bahasa daerah atau bahasa suku mereka sendiri, dengan yang paling banyak dituturkan adalah bahasa Jawa dan Sunda yang juga memberikan pengaruh besar ke dalam elemen bahasa Indonesia itu sendiri
+Dengan penutur bahasa yang besar di seantero negeri beserta dengan diaspora yang tinggal di luar negeri, bahasa Indonesia masuk sebagai salah satu bahasa yang paling banyak digunakan atau dituturkan di seluruh dunia
+Selain dalam skala nasional, bahasa Indonesia juga diakui sebagai salah satu bahasa resmi di negara lain seperti Timor Leste
+Bahasa Indonesia juga secara resmi diajarkan dan digunakan di sekolah, universitas maupun institusi di seluruh dunia, terutama di Australia, Belanda, Jepang, Korea Selatan, Timor Leste, Vietnam, Taiwan, Amerika Serikat, Inggris, dll
+Memiliki keterikatan sejarah yang panjang dengan bangsa-bangsa Eropa khususnya sejak era kolonialisme, beberapa kosakata Indonesia telah diserap ke dalam beberapa bahasa Eropa, terutama bahasa Belanda dan Inggris
+Bahasa Indonesia sendiri juga memiliki banyak kata serapan yang berasal dari bahasa-bahasa Eropa, terutama dari bahasa Belanda, Portugis, Spanyol, dan Inggris
+Bahasa Indonesia juga memiliki kata serapan yang berasal dari bahasa Sanskerta, Tionghoa, dan Arab yang membaur menjadi elemen dalam bahasa Indonesia yang terpengaruh karena adanya faktor-faktor seperti aktivitas perdagangan maupun religius yang telah berlangsung sejak zaman kuno di wilayah kepulauan Indonesia
+Akar bahasa Indonesia baku adalah bahasa Melayu Riau (sekarang Kepulauan Riau), sedangkan akar bahasa Indonesia gaul Jakarta adalah bahasa Betawi
+Dalam perkembangannya, bahasa ini mengalami perubahan akibat penggunaannya sebagai bahasa kerja di lingkungan administrasi kolonial dan berbagai proses pembakuan sejak awal abad ke-20
+Penamaan "bahasa Indonesia" diawali sejak dicanangkannya Sumpah Pemuda pada 28 Oktober 1928, untuk menghindari kesan "imperialisme bahasa" apabila nama bahasa Melayu tetap digunakan
+Proses ini menyebabkan berbedanya bahasa Indonesia saat ini dari varian bahasa Melayu yang digunakan di Riau dan kepulauan maupun Semenanjung Malaya
+Hingga saat ini, bahasa Indonesia merupakan bahasa yang hidup, yang terus menghasilkan kata-kata baru, baik melalui penciptaan maupun penyerapan dari bahasa daerah dan bahasa asing
+Pada tahun 1953, setidaknya terdapat 23 ribu jumlah kosakata dalam kamus bahasa Indonesia yang sebagian besar diadopsi dari bahasa Melayu
+Hingga sekarang jumlah kosakata dalam kamus bahasa Indonesia terus bertambah
+Meskipun dipahami dan dituturkan oleh lebih dari 90% warga Indonesia, bahasa Indonesia bukanlah bahasa ibu bagi kebanyakan penuturnya
+Sebagian besar warga Indonesia menggunakan salah satu dari 748 bahasa yang ada di Indonesia sebagai bahasa ibu
+Istilah "bahasa Indonesia" paling umum dikaitkan dengan bentuk baku yang digunakan dalam situasi resmi
+Ragam bahasa baku tersebut berhubungan diglosik dengan bentuk-bentuk bahasa Melayu vernakular yang digunakan sebagai peranti komunikasi sehari-hari
+Artinya, penutur bahasa Indonesia kerap kali menggunakan ragam sehari-hari dan/atau mencampuradukkan dengan dialek Melayu lainnya atau bahasa ibunya
+Meskipun demikian, bahasa Indonesia digunakan sangat luas di perguruan-perguruan, di media massa, sastra, perangkat lunak, surat-menyurat resmi, dan berbagai forum publik lainnya, sehingga dapatlah dikatakan bahwa bahasa Indonesia digunakan oleh semua warga Indonesia
+Fonologi dan tata bahasa bahasa Indonesia dianggap relatif mudah
+Menurut sebagian peneliti, dasar-dasar yang penting untuk komunikasi dasar dapat dipelajari hanya dalam kurun waktu beberapa minggu
+Istilah bahasa Indonesia juga terkadang digunakan dalam bahasa Inggris dan bahasa lain untuk menyebut bahasa nasional Indonesia
+Bahasa Indonesia terkadang disingkat menjadi Bahasa oleh orang asing yang menganggap bahwa itu adalah nama bahasanya
+Namun, kata "bahasa" hanya berarti bahasa (language)
+Misalnya, Korean language diterjemahkan menjadi bahasa Korea
+Orang Indonesia pada umumnya tidak menggunakan kata Bahasa saja untuk menyebut bahasa nasionalnya
+Sejarah
+
+Zaman kerajaan Hindu-Buddha 
+
+Sejumlah prasasti berbahasa Melayu Kuno dari Sriwijaya ditemukan di pesisir tenggara Pulau Sumatra
+Hal ini menunjukkan bahwa bahasa Melayu menyebar ke berbagai tempat di Nusantara dari wilayah yang strategis untuk pelayaran dan perdagangan
+Bahasa Melayu Kuno yang digunakan pada saat itu menunjukkan penggunaan awalan ni- dan mer-, bukan di- dan ber-
+Contohnya merwuat "berbuat", "melakukan" dan nimakan "dimakan"
+Ini menunjukkan kemiripan dan relasi dengan bahasa Proto-Melayu-Polinesia dan Proto-Austronesia
+Kedua awalan ini muncul di prasasti-prasasti tersebut
+Huruf "h" di awal kata masih dijaga, mencerminkan asalnya utamanya dari bahasa Proto-Austronesia *q
+Contohnya pada kata hujung "ujung" dan mahu "mau", "bermaksud"
+Di beberapa dialek dan bahasa Melayu modern, "h" di awal kata masih dijaga, sementara pada yang lain hilang atau dianggap tidak baku
+Misalnya, item "hitam" dan hutang "utang"
+Namun, beberapa kata seperti hati tidak berubah menjadi *ati dalam bahasa Indonesia
+Hilangnya huruf "h" ini dapat didorong oleh pengucapan "r" yang cenderung uvular (, ), lokasi yang hampir sama dengan "h"
+Sementara itu, istilah Melayu adalah sebutan untuk Kerajaan Melayu, sebuah kerajaan Hindu-Buddha yang bertempat di hulu sungai Batang Hari
+Pada awalnya, istilah tersebut merujuk pada wilayah kerajaan Melayu yang yang merupakan bagian wilayah pulau Sumatra
+Namun, seiring berkembangnya zaman, istilah Melayu mencakup wilayah geografis tidak hanya merujuk pada Kerajaan Melayu, melainkan negeri-negeri di pulau Sumatra
+Bahasa Melayu Kuno yang berkembang di Sumatra memiliki logat "o", yang digunakan pada Melayu Jambi, Minangkabau, Kerinci, Palembang, dan Bengkulu
+Dalam perkembangannya, bangsa Melayu melakukan migrasi besar-besaran ke Semenanjung Malaysia (Hujung Medini) dan kerajaan-kerajaan Islam yang pusat mandalanya adalah Kesultanan Malaka pada masa perkembangannya
+Istilah Melayu kemudian bergeser kepada Semenanjung Malaka (Semenanjung Malaysia) yang akhirnya disebut Semenanjung Melayu atau Semenanjung Tanah Melayu
+Akan tetapi, kenyataannya adalah istilah Melayu itu berasal dari Indonesia
+Bahasa Melayu yang berkembang di sekitar daerah Semenanjung Malaka berlogat "e"
+Pada tahun 1512, Kesultanan Malaka dimusnahkan oleh Portugis sehingga penduduknya diaspora sampai ke kawasan timur kepulauan Nusantara
